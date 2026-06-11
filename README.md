@@ -20,3 +20,13 @@ Docker | ClickHouse | Power BI Desktop | DAX (Row-Level Security) | Windows ODBC
 Data access is restricted at the row level inside the Power BI data model using optimized DAX rules:
 * SP_Manager Role -> [customer_state] = "SP" (Filters dashboard to show São Paulo data only)
 * RJ_Manager Role -> [customer_state] = "RJ" (Filters dashboard to show Rio de Janeiro data only)
+
+## Visuals & RLS Proofs
+
+### 1. Full Executive View (All Regions)
+Full un-filtered dashboard showing complete nationwide e-commerce distribution.
+![Full Executive View](images/dashboard_full.png)
+
+### 2. Restricted Regional View (SP_Manager Role Active)
+Row-Level Security in action. The dashboard automatically filters out all other states, recalculating metrics exclusively for São Paulo infrastructure.
+![Restricted Regional View](images/dashboard_rls_sp.png)
